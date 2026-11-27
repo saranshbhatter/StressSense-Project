@@ -1,0 +1,30 @@
+[
+    {
+        "model": "Logistic Regression",
+        "test_accuracy": 0.6208,
+        "test_macro_f1": 0.6162,
+        "cv_accuracy_mean": 0.6083,
+        "cv_macro_f1_mean": 0.6052
+    },
+    {
+        "model": "Random Forest",
+        "test_accuracy": 0.575,
+        "test_macro_f1": 0.5562,
+        "cv_accuracy_mean": 0.5573,
+        "cv_macro_f1_mean": 0.5488
+    },
+    {
+        "model": "Extra Trees",
+        "test_accuracy": 0.5625,
+        "test_macro_f1": 0.5444,
+        "cv_accuracy_mean": 0.5375,
+        "cv_macro_f1_mean": 0.527
+    },
+    {
+        "model": "Dummy Baseline",
+        "test_accuracy": 0.3333,
+        "test_macro_f1": 0.1667,
+        "cv_accuracy_mean": 0.3333,
+        "cv_macro_f1_mean": 0.1667
+    }
+]
